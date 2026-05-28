@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Modern responsive personal portfolio website for a creative developer and designer.">
+  <title> Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="light">
+  <nav class="navbar navbar-expand-lg fixed-top navbar-blur" aria-label="Primary navigation">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home" aria-label="Alex Morgan home">
+        <span class="brand-mark">RO</span>
+        Rosfer Olazo
+      </a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-2">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <i class="bi bi-moon-stars" aria-hidden="true"></i>
+        </button>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse order-lg-1" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="hero-section d-flex align-items-center">
+      <div class="container position-relative">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7">
+            <div class="hero-content reveal">
+              <span class="eyebrow">Creative Developer & Visual Designer</span>
+              <h1 class="display-4 fw-bold mb-4">Building calm, polished digital experiences.</h1>
+              <p class="lead mb-4">
+                I design and develop responsive websites, modern interfaces, and brand-ready visuals for founders, studios, and growing teams.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="#services" class="btn btn-primary btn-lg">
+                  <i class="bi bi-grid-1x2" aria-hidden="true"></i>
+                  View Services
+                </a>
+                <a href="#contact" class="btn btn-outline-dark btn-lg">
+                  <i class="bi bi-send" aria-hidden="true"></i>
+                  Contact Me
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-portrait reveal delay-1" aria-label="Portfolio profile visual">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80" alt="Professional portrait placeholder">
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-metrics reveal delay-2" aria-label="Portfolio highlights">
+          <div>
+            <strong>1</strong>
+            <span>Projects Delivered</span>
+          </div>
+          <div>
+            <strong>1</strong>
+            <span>Happy Clients</span>
+          </div>
+          <div>
+            <strong>5</strong>
+            <span>Core Disciplines</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="about-image reveal">
+              <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=900&q=80" alt="Designer workspace placeholder">
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="section-heading reveal">
+              <span class="eyebrow">About Me</span>
+              <h2>Thoughtful design, precise code, and reliable delivery.</h2>
+            </div>
+            <p class="section-copy reveal">
+              I am a multidisciplinary creative developer focused on building fast, accessible, and visually refined web experiences. My work blends clean interface design, responsive frontend development, and brand storytelling to help ideas feel polished from the first click.
+            </p>
+
+            <div class="row g-3 mt-3">
+              <div class="col-sm-6">
+                <div class="highlight-item reveal delay-1">
+                  <i class="bi bi-briefcase" aria-hidden="true"></i>
+                  <div>
+                    <h3>Experience</h3>
+                    <p>Practical knowledge across websites, campaigns, and digital products.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="highlight-item reveal delay-1">
+                  <i class="bi bi-stars" aria-hidden="true"></i>
+                  <div>
+                    <h3>Creativity</h3>
+                    <p>Fresh visual direction grounded in usability and clear communication.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="highlight-item reveal delay-2">
+                  <i class="bi bi-lightning-charge" aria-hidden="true"></i>
+                  <div>
+                    <h3>Fast Delivery</h3>
+                    <p>Efficient workflows that keep projects moving without losing detail.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="highlight-item reveal delay-2">
+                  <i class="bi bi-shield-check" aria-hidden="true"></i>
+                  <div>
+                    <h3>Professionalism</h3>
+                    <p>Clear communication, organized handoffs, and dependable support.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section-padding section-muted">
+      <div class="container">
+        <div class="section-heading text-center mx-auto reveal">
+          <span class="eyebrow">Services</span>
+          <h2>Creative services for modern brands.</h2>
+          <p>Focused support for polished interfaces, stronger visuals, and responsive digital launches.</p>
+        </div>
+
+        <div class="row g-4 mt-4">
+          <div class="col-md-6 col-xl">
+            <article class="service-card reveal">
+              <i class="bi bi-window-sidebar service-icon" aria-hidden="true"></i>
+              <h3>Web Design</h3>
+              <p>Clean, responsive website layouts with strong visual hierarchy and conversion-focused structure.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl">
+            <article class="service-card reveal delay-1">
+              <i class="bi bi-code-slash service-icon" aria-hidden="true"></i>
+              <h3>Frontend Development</h3>
+              <p>Accessible, maintainable interfaces built with semantic HTML, CSS, Bootstrap, and JavaScript.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl">
+            <article class="service-card reveal delay-2">
+              <i class="bi bi-bezier2 service-icon" aria-hidden="true"></i>
+              <h3>UI/UX Design</h3>
+              <p>Flows, wireframes, and interface systems that make products feel intuitive and easy to use.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl">
+            <article class="service-card reveal delay-3">
+              <i class="bi bi-camera service-icon" aria-hidden="true"></i>
+              <h3>Photography</h3>
+              <p>Creative direction and image curation for portfolios, product pages, and personal brands.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-xl">
+            <article class="service-card reveal delay-4">
+              <i class="bi bi-palette service-icon" aria-hidden="true"></i>
+              <h3>Branding</h3>
+              <p>Visual identity foundations, color systems, and digital assets with a consistent brand voice.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-padding skills-section">
+      <div class="container">
+        <div class="row g-5 align-items-center">
+          <div class="col-lg-5">
+            <div class="section-heading reveal">
+              <span class="eyebrow">Tools & Skills</span>
+              <h2>Practical tools for beautiful execution.</h2>
+              <p>My workflow combines frontend fundamentals, visual design tools, and version control for a smooth build process.</p>
+            </div>
+            <div class="tool-badges reveal delay-1" aria-label="Tools list">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Bootstrap</span>
+              <span>JavaScript</span>
+              <span>Git</span>
+              <span>Figma</span>
+              <span>Photoshop</span>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="skills-panel reveal delay-1">
+              <div class="skill-item">
+                <div class="d-flex justify-content-between">
+                  <span>HTML5</span>
+                  <span>95%</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="HTML5 skill level" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" data-progress="95"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between">
+                  <span>CSS3</span>
+                  <span>92%</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="CSS3 skill level" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" data-progress="92"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between">
+                  <span>Bootstrap</span>
+                  <span>90%</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="Bootstrap skill level" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" data-progress="90"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between">
+                  <span>JavaScript</span>
+                  <span>86%</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="JavaScript skill level" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" data-progress="86"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between">
+                  <span>Figma & Photoshop</span>
+                  <span>88%</span>
+                </div>
+                <div class="progress" role="progressbar" aria-label="Design tools skill level" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" data-progress="88"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-padding section-muted">
+      <div class="container">
+        <div class="section-heading text-center mx-auto reveal">
+          <span class="eyebrow">Portfolio</span>
+          <h2>Selected project work.</h2>
+          <p>A mix of responsive websites, visual systems, and polished product interfaces.</p>
+        </div>
+
+        <div class="row g-4 mt-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card reveal">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="Analytics dashboard project preview">
+              <div class="project-body">
+                <span class="project-tag">Web App</span>
+                <h3>Insight Dashboard</h3>
+                <p>A responsive analytics interface with tidy data cards, filters, and clean information density.</p>
+                <div class="project-actions">
+                  <a href="#" class="btn btn-sm btn-primary">Live Preview</a>
+                  <a href="#" class="btn btn-sm btn-outline-dark">Source Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card reveal delay-1">
+              <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=900&q=80" alt="Brand identity project preview">
+              <div class="project-body">
+                <span class="project-tag">Branding</span>
+                <h3>Studio Identity</h3>
+                <p>A minimal brand system with visual guidelines, launch assets, and a refined web presence.</p>
+                <div class="project-actions">
+                  <a href="#" class="btn btn-sm btn-primary">Live Preview</a>
+                  <a href="#" class="btn btn-sm btn-outline-dark">Source Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="project-card reveal delay-2">
+              <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900&q=80" alt="Mobile interface project preview">
+              <div class="project-body">
+                <span class="project-tag">UI/UX</span>
+                <h3>LaunchFlow UI</h3>
+                <p>A product landing and onboarding flow designed for clarity, speed, and mobile usability.</p>
+                <div class="project-actions">
+                  <a href="#" class="btn btn-sm btn-primary">Live Preview</a>
+                  <a href="#" class="btn btn-sm btn-outline-dark">Source Code</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <div class="col-lg-5">
+            <div class="section-heading reveal">
+              <span class="eyebrow">Contact</span>
+              <h2>Have a project in mind?</h2>
+              <p>Share a few details and I will get back to you with next steps, timing, and a clear path forward.</p>
+            </div>
+
+            <div class="contact-info reveal delay-1">
+              <a href="mailto:rosferolazo01@gmail.com">
+                <i class="bi bi-envelope" aria-hidden="true"></i>
+                rosferolazo01@gmail.com
+              </a>
+              <a href="tel:+15551234567">
+                <i class="bi bi-telephone" aria-hidden="true"></i>
+                +63 975 - 053 - 9202
+              </a>
+              <div class="social-links" aria-label="Social media links">
+                <a href="https://www.linkedin.com/in/rosfer-olazo-a0b977258/?skipRedirect=true  " aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+                <a href="https://github.com/rmolazo" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+                <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+                <a href="https://www.facebook.com/refsorozalo" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <form class="contact-form reveal delay-1" id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="name" name="name" autocomplete="name" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" name="message" rows="6" required></textarea>
+                  <div class="invalid-feedback">Please write a short message.</div>
+                </div>
+                <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                  <button class="btn btn-primary btn-lg" type="submit">
+                    <i class="bi bi-send" aria-hidden="true"></i>
+                    Send Message
+                  </button>
+                  <p class="form-status mb-0" id="formStatus" aria-live="polite"></p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p class="mb-0">&copy; <span id="currentYear"></span> Rosfer Olazo. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
